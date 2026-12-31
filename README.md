@@ -18,10 +18,8 @@ Trained and evaluated on **ASVspoof 2019 Logical Access (LA)** (16 kHz lossless 
 
 ## Results (at Dev-Calibrated Threshold `0.340073`)
 
-| Split | Attack Types | EER (%) | Accuracy | Precision | Recall (Spoof) |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **Dev** | Known (`A01`–`A06`) | **0.04%** | — | — | — |
-| **Eval** | Unseen (`A07`–`A19`) | **6.38%** | 72.33% | 100.00% | 69.15% |
+- **Dev (Known Attacks `A01`–`A06`):** **0.04% EER** *(used for early stopping and selecting the `0.340073` threshold)*
+- **Eval (Unseen Attacks `A07`–`A19` @ `0.340073`):** **6.38% EER** | **72.33%** Accuracy | **100.00%** Precision | **69.15%** Spoof Recall
 
 - **Strongest Unseen Attacks:** `A09` (0.00% EER), `A16` (0.03%), `A14` & `A18` (0.04%), `A19` (0.10%), `A07` (0.12%), `A08` (0.16%).
 - **Hardest Unseen Attack:** `A17` (31.99% EER, waveform-filtering voice conversion).
