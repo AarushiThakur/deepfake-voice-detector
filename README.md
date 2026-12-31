@@ -2,7 +2,7 @@
 
 A from-scratch deep learning audio anti-spoofing classifier built in PyTorch to distinguish genuine human speech (`bonafide`) from synthetic text-to-speech (TTS) and voice conversion (VC) audio (`spoof`), complete with a FastAPI web UI.
 ## Web UI Demo
-![Deepfake Voice Detector Web UI](demo-ui.jpg)
+![Deepfake Voice Detector Web UI](demo-ui.jpg.png)
 ## Dataset & Citation
 Trained and evaluated on **ASVspoof 2019 Logical Access (LA)** (16 kHz lossless FLAC):
 - **Train:** 25,380 clips (2,580 bonafide, 22,800 spoof — attacks `A01`–`A06`)
